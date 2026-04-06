@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Microsoft Clone</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        .navbar {
+            font-size: 14px;
+        }
+
+        .nav-link {
+            color: #262626 !important;
+            margin: 0 8px;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+
+        .ms-logo {
+            width: 20px;
+            height: 20px;
+            margin-right: 6px;
+        }
+
+        .right-icons i {
+            margin-left: 15px;
+            cursor: pointer;
+        }
+
+        .carousel-indicators {
+            gap: 6px;
+        }
+
+        .carousel-indicators button {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: #000;
+        }
+
+        .btn-light {
+            border-radius: 50%;
+            width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        .card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h4 {
+            font-size: 20px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #555;
+        }
+        body{
+            background-color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center fw-semibold" href="#">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" class="ms-logo">
+                Microsoft
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Microsoft 365</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Azure</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Copilot</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Windows</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Surface</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Xbox</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Support</a></li>
+                </ul>
+
+                <div class="d-flex align-items-center right-icons">
+                    <i class="bi bi-search"></i>
+                    <i class="bi bi-cart"></i>
+                    <span class="ms-3">Sign in</span>
+                    <i class="bi bi-person-circle"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO CAROUSEL -->
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <div class="d-flex align-items-center" style="background-image: url('https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Desktop-M365-Icon-Bounce-Premium:VP5-1920x600');
+               background-size: cover;
+               background-position: center;
+               height: 600px;">
+                    <div class="container">
+                        <div class="col-lg-5 text-dark">
+                            <h1 class="fw-semibold display-5">Your productivity,<br>supercharged</h1>
+                            <p class="mt-3">Microsoft 365 delivers cloud storage, advanced security and Microsoft
+                                Copilot.</p>
+                            <a href="#" class="btn btn-primary mt-3">Shop Microsoft 365</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="d-flex align-items-center" style="background-image: url('https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Highlight-Surface-Laptop-AI-7Ed-Sapphire-MC001-3000x1682:VP5-1920x600');
+               background-size: cover;
+               background-position: center;
+               height: 600px;">
+                    <div class="container">
+                        <div class="col-lg-5 text-dark">
+                            <h1 class="fw-semibold display-5">Meet Surface Laptop</h1>
+                            <p class="mt-3">Unlock AI features like Live Captions and Cocreator.</p>
+                            <a href="#" class="btn btn-primary mt-3">Learn more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Bottom Controls -->
+    <div class="d-flex justify-content-center align-items-center mt-3">
+        <button class="btn btn-light me-2" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <i class="bi bi-chevron-left"></i>
+        </button>
+
+        <div class="carousel-indicators position-static m-0">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        </div>
+
+        <button class="btn btn-light ms-2" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <i class="bi bi-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- ICONS SECTION -->
+    <div class="bg-light py-5 bg-white">
+        <div class="container bg-white">
+            <div class="row text-center">
+                <div class="col-md-3">
+                    <img class="w-25"
+                        src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Link-List-Icons-Microsoft-365?wid=40&hei=40 ">
+                    <p><a href="#" class="text-primary">Choose your Microsoft 365</a></p>
+                </div>
+
+                <div class="col-md-3">
+                    <img class="w-25"
+                        src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Link-List-Icons-Xbox-Games-Consoles?wid=40&hei=40">
+                    <p><a href="#" class="text-primary">Shop Xbox</a></p>
+                </div>
+
+                <div class="col-md-3">
+                    <img class="w-25"
+                        src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Link-List-Icons-Microsoft-365?wid=40&hei=40">
+                    <p><a href="#" class="text-primary">Get Windows 11</a></p>
+                </div>
+
+                <div class="col-md-3">
+                    <img class="w-25"
+                        src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Link-List-Icons-Surface-Devices?wid=40&hei=40">
+                    <p><a href="#" class="text-primary">Explore Surface devices</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARDS SECTION -->
+    <div class="container py-5">
+        <div class="row g-4">
+
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Pro-AI-11Ed-Sapphire-MC001?wid=380&hei=213&fit=crop"
+                        class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h4 class="fw-semibold">Surface Pro, Copilot+ PC</h4>
+                        <p>This laptop's unrivalled flexibility and AI features like Cocreator enable you to do more
+                            than you ever
+                            imagined.</p>
+                        <a href="#" class="btn btn-primary mt-auto">Learn more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Digital-Content-Xbox-Game-Pass-Oct25?fmt=png-alpha&wid=380&hei=213&fit=crop"
+                        class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h4 class="fw-semibold">Xbox Game Pass Ultimate</h4>
+                        <p>Play new titles on day one. Enjoy hundreds of high-quality games with friends on console, PC
+                            or cloud.
+                        </p>
+                        <a href="#" class="btn btn-primary mt-auto">Join now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-XSX-CP-Xbox-Series-X?wid=380&hei=213&fit=crop"
+                        class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h4 class="fw-semibold">Xbox Series X</h4>
+                        <p>The fastest, most powerful Xbox ever.</p>
+                        <a href="#" class="btn btn-primary mt-auto">Shop Xbox Series X</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-XSS-CP-Xbox-Series-S-Evergreen?wid=380&hei=213&fit=crop"
+                        class="card-img-top">
+                    <div class="card-body d-flex flex-column">
+                        <h4 class="fw-semibold">Xbox Series S</h4>
+                        <p>Next-gen performance in the smallest Xbox ever.</p>
+                        <a href="#" class="btn btn-primary mt-auto">Shop Xbox Series S</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- WINDOWS 11 HERO SECTION -->
+        <div class="container-fluid p-0">
+            <div class="position-relative">
+
+                <!-- Background Image -->
+                <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Highlight-Hero-Windows11-GlobalLaunch:VP5-1596x600"
+                    class="w-100" style="height: 500px; object-fit: cover;">
+
+                <!-- Text Content -->
+                <div class="position-absolute top-50 start-0 translate-middle-y text-white"
+                    style="padding-left: 100px; max-width: 500px;">
+
+                    <h1 class="fw-semibold">
+                        Designed for life today <br> – and tomorrow
+                    </h1>
+
+                    <p class="mt-3">
+                        The next-generation of games. Your goals. Friends and family.
+                        Windows 11 was made to bring you closer to everything you love.
+                    </p>
+
+                    <button class="btn btn-primary mt-2">
+                        See if your PC is ready
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="container py-5">
+            <h2 class="mb-4 fw-bold">For business</h2>
+
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Pro-AI-11Ed-Platinum-x86-001-COMMR?wid=380&hei=213&fit=crop"
+                            class="card-img-top" alt="Surface Pro">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2">New</span>
+                            <h5 class="card-title">Surface Pro for Business, Copilot+ PC | Intel</h5>
+                            <p class="card-text">
+                                Ultra-versatile and built with Intel® Core™ Ultra processors that power AI experiences.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#" class="btn btn-primary w-100">Learn more</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Microsoft-365-Copilot-COMMR-0625?wid=380&hei=213&fit=crop"
+                            class="card-img-top" alt="Copilot">
+                        <div class="card-body">
+                            <h5 class="card-title">Microsoft 365 Copilot</h5>
+                            <p class="card-text">
+                                Save time and focus on what matters most with AI in Microsoft 365.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#" class="btn btn-primary w-100">Learn more</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Feature-Azure-Wave-Off-White?wid=380&hei=213&fit=crop"
+                            class="card-img-top" alt="Azure">
+                        <div class="card-body">
+                            <h5 class="card-title">Limitless innovation</h5>
+                            <p class="card-text">
+                                Design, fuel and operationalise systems that learn and adapt with Azure.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#" class="btn btn-primary w-100">Get started with Azure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Visual-Studio-2026-Screen-Closeup?wid=380&hei=213&fit=crop"
+                            class="card-img-top" alt="Visual Studio">
+                        <div class="card-body">
+                            <h5 class="card-title">Visual Studio 2026</h5>
+                            <p class="card-text">
+                                Unleash potential with the world's most popular IDE for developers.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#" class="btn btn-primary w-100">Download Visual Studio</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- FOOTER TOP BAR -->
+        <div class="bg-light py-5 border-top w-100 h-100">
+            <div class="container d-flex justify-content-between align-items-center flex-wrap ">
+
+                <!-- LEFT -->
+                <div class="d-flex align-items-center gap-3">
+                    <span class="text-dark">Follow Microsoft</span>
+
+                    <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Facebook%202x?scl=1"
+                        width="20">
+                    <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/icon-MSCOM-X-64x64?scl=1"
+                        width="20">
+                    <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/YouTube%202x?scl=1"
+                        width="20">
+       
+                </div>
+               
+                <a href="#"
+                    class="btn btn-light border d-inline-flex align-items-center gap-2 px-3 py-2 rounded-0 text-nowrap w-25">
+
+                    <span>↑</span>
+                    <span>Back to top</span>
+
+                </a>
+
+            </div>
+        </div>
+
+        <!-- MAIN FOOTER -->
+        <footer class="bg-light pt-5">
+
+            <div class="container">
+                <div class="row gy-4">
+
+                    <!-- COLUMN -->
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <h6 class="fw-semibold mb-3">What's new</h6>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Surface Pro</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Surface Laptop</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Copilot for
+                                    organizations</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Copilot for personal
+                                    use</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft 365</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Explore Microsoft
+                                    products</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Windows 11 apps</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- COLUMN -->
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <h6 class="fw-semibold mb-3">Microsoft Store</h6>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Account profile</a>
+                            </li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Download Center</a>
+                            </li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft Store
+                                    Support</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Returns</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Order tracking</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- COLUMN -->
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <h6 class="fw-semibold mb-3">Education</h6>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft in
+                                    education</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Devices for
+                                    education</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft Teams for
+                                    Education</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft 365
+                                    Education</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Office Education</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- COLUMN -->
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <h6 class="fw-semibold mb-3">Business</h6>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft AI</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft Security</a>
+                            </li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Azure</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Dynamics 365</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft 365</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- COLUMN -->
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <h6 class="fw-semibold mb-3">Developer & IT</h6>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft Developer</a>
+                            </li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft Learn</a>
+                            </li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Support for AI
+                                    marketplace apps</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft Tech
+                                    Community</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Microsoft
+                                    Marketplace</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- COLUMN -->
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <h6 class="fw-semibold mb-3">Company</h6>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Careers</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">About Microsoft</a>
+                            </li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Company news</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Privacy at
+                                    Microsoft</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Investors</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- BOTTOM -->
+            <div class="border-top mt-4 py-3">
+                <div
+                    class="container d-flex flex-column flex-md-row justify-content-between align-items-center small text-muted">
+
+                    <!-- LEFT -->
+                    <div class="mb-2 mb-md-0 text-center text-md-start">
+                        🌐 English (India) &nbsp;&nbsp; ✔ Your Privacy Choices &nbsp;&nbsp; Consumer Health Privacy
+                    </div>
+
+                    <!-- RIGHT -->
+                    <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-md-end">
+                        <a href="#" class="text-muted text-decoration-none">Contact Microsoft</a>
+                        <a href="#" class="text-muted text-decoration-none">Privacy</a>
+                        <a href="#" class="text-muted text-decoration-none">Terms of use</a>
+                        <a href="#" class="text-muted text-decoration-none">Trademarks</a>
+                        <a href="#" class="text-muted text-decoration-none">About our ads</a>
+                        <span>© Microsoft 2026</span>
+                    </div>
+
+                </div>
+            </div>
+
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
